@@ -2,7 +2,7 @@
 
 ### Overview
 
-Agnostic API Reliability Testing Language (AARTL) is a platform-agnostic declarative domain-specific language for testing HTTP servers using the server’s API, it is implemented in TypeScript as a dependency-free high-performance Node.js application. An AARTL test is a human-readable declaration of the expected response from a server endpoint given one or more requests.
+Agnostic API Reliability Testing Language (AARTL) is a platform-agnostic declarative domain-specific language for testing HTTP servers using the server’s API, it is implemented in TypeScript as a dependency-free high-performance Node.js application. An AARTL test is a human-readable declaration of the expected response from a server endpoint given one or more requests. [See the features of AARTL in this video](https://vimeo.com/446373349).
 
 ### Getting started
 
