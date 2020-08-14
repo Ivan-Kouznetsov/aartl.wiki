@@ -23,16 +23,16 @@ The possible rules are (_x, y, z in the rules refer to parameters_):
 |count >= x| checks if the number of values that matches the JSON path is greater than or equal to x|
 |count < x| checks if the number of values that matches the JSON path is less than x|
 |count <= x| checks if the number of values that matches the JSON path is less than or equal to x|
-|each has x| checks if each of values that matches the JSON path is an object with a property called x|
-|properties limited to x y z| checks if each of values that matches the JSON path is an object the properties of which cannot be anything other than x y or z|
-|is after x| checks if each of values that matches the JSON path is a date after x |
-|is as early as x| checks if each of values that matches the JSON path is a date as early as x |
-|is as late as x| checks if each of values that matches the JSON path is a date up to and including x |
-|is a date| checks if each of values that matches the JSON path is a date |
-|is earlier than x| checks if each of values that matches the JSON path is a date earlier than x|
-|is same date as x| checks if each of values that matches the JSON path is a date with the same year day, month, and day as x|
-|is same date and time as x| checks if each of values that matches the JSON path is a date with the same year day, month, and day and time as x |
-|is sorted asc/desc| checks if the values that matches the JSON path are stored in either ascending or descending order, one of the following types is automatically inferred: number, date, string  |
+|each has x| checks if every value that matches the JSON path is an object with a property called x|
+|properties limited to x y z| checks if every value that matches the JSON path is an object the properties of which cannot be anything other than x y or z|
+|is after x| checks if every value that matches the JSON path is a date after x |
+|is as early as x| checks if every value that matches the JSON path is a date as early as x |
+|is as late as x| checks if every value that matches the JSON path is a date up to and including x |
+|is a date| checks if every value that matches the JSON path is a date |
+|is earlier than x| checks if every value that matches the JSON path is a date earlier than x|
+|is same date as x| checks if every value that matches the JSON path is a date with the same year day, month, and day as x|
+|is same date and time as x| checks if every value that matches the JSON path is a date with the same year day, month, and day and time as x |
+|is sorted asc/desc| checks if the values that match the JSON path are stored in either ascending or descending order, one of the following types is automatically inferred: number, date, string  |
 
 Header expectations consist of:
 
