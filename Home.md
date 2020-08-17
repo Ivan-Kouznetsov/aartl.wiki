@@ -11,8 +11,8 @@ Agnostic API Reliability Testing Language (AARTL) is a platform-agnostic declara
 3. Open a terminal window
 4. Run the example file
 
-    `aartl.exe -f example.aartl --report` on Windows
-    `./aartl -f example.aartl --report` on Linux and macOS
+    `aartl.exe -f example.aartl --report` on Windows  
+    `./aartl -f example.aartl --report` on Linux and macOS  
 
 5. Observe the output and open the report file
 
